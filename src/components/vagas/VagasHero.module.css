@@ -174,3 +174,5 @@
     font-size: 12px;
   }
 }
+
+@media (min-width: 1700px) { .container::before { width: 700px; right: -83px; bottom: -4px; } }
